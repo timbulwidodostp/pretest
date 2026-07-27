@@ -1,4 +1,21 @@
-D 'verswlr': Perform versatile weighted log-rank test Use verswlr With STATA 19
+D 'pretest': Thresholded DID diagnostics under conditional extrapolation Use pretest With STATA 19
 D
-F verswlr.ado
-F verswlr.sthlp
+F _pretest_ci.mata
+F _pretest_covariance.mata
+F _pretest_data_quality.ado
+F _pretest_detect_panel.ado
+F _pretest_estimators.mata
+F _pretest_graph.ado
+F _pretest_kappa.mata
+F _pretest_main.mata
+F _pretest_output.ado
+F _pretest_parse.ado
+F _pretest_parse_time.ado
+F _pretest_psi.mata
+F _pretest_simulation.mata
+F _pretest_utils.mata
+F _pretest_validate.ado
+F _pretest_violations.mata
+F lpretest.mlib
+F pretest.ado
+F pretest.sthlp
