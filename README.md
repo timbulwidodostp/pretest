@@ -1,6 +1,8 @@
 # pretest
 Thresholded DID diagnostics under conditional extrapolation Use pretest With STATA 19
 
+https://www.youtube.com/watch?v=SWqG20AhCMc
+
 Olah Data Semarang
 
 WA: +6285227746673 (085227746673)
